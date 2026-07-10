@@ -1,0 +1,8 @@
+prometheus-client
+pandas
+numpy
+streamlit
+plotly
+chromadb
+sentence-transformers
+python-dotenv
